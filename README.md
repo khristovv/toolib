@@ -2,7 +2,7 @@
 
 > A curated personal library of cool websites and tools worth bookmarking.
 
-📚 **29 tools** · 🗓️ **Last updated:** November 2026
+📚 **30 tools** · 🗓️ **Last updated:** November 2026
 
 ---
 
@@ -24,7 +24,7 @@ Toolib is a non-commercial project. It isn't monetized in any way, and it never 
   - [Excalidraw](#excalidraw)
   - [FigCraft](#figcraft)
   - [TerraInk](#terraink)
-- [Developer Tools](#developer-tools) (11)
+- [Developer Tools](#developer-tools) (12)
   - [Bruno](#bruno)
   - [Bundlephobia](#bundlephobia)
   - [Can I email](#can-i-email)
@@ -32,6 +32,7 @@ Toolib is a non-commercial project. It isn't monetized in any way, and it never 
   - [Crontab Guru](#crontab-guru)
   - [crt.sh](#crtsh)
   - [cssdb](#cssdb)
+  - [deck.gl](#deckgl)
   - [Localtunnel](#localtunnel)
   - [Lorem Picsum](#lorem-picsum)
   - [Regex101](#regex101)
@@ -217,6 +218,21 @@ A free search engine for Certificate Transparency logs, showing every publicly l
 | **Source** | [github.com/csstools/cssdb](https://github.com/csstools/cssdb) |
 
 A database of CSS features tracked by how far they are in the process of becoming web standards, maintained by CSSTools. Each feature gets a stage, a short description, example code, browser support from MDN's compatibility data, and links to the docs and spec. Also lists the PostCSS plugins and polyfills that let you use a feature today, and which of them ship with postcss-preset-env.
+
+---
+
+#### deck.gl
+
+<p align="center">
+    <img src="assets/thumbnails/deckgl.png" alt="deck.gl" width="466">
+</p>
+
+| | |
+|---|---|
+| **Website** | [deck.gl](https://deck.gl) |
+| **Source** | [github.com/visgl/deck.gl](https://github.com/visgl/deck.gl) |
+
+An open-source, GPU-powered framework for visualizing large datasets with WebGL2 and WebGPU. Builds maps, 3D scenes, and other visuals by stacking composable layers such as arcs, hexagons, heatmaps, and point clouds, with picking, highlighting, and filtering built in. Works standalone or with base maps like MapLibre, Mapbox, and Google Maps, and offers JavaScript, React, and Python (pydeck) APIs.
 
 ---
 

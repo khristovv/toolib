@@ -347,3 +347,16 @@
     subdomains. Each certificate links to its full decoded details, revocation
     status, and lint results, and results are also available as JSON or an Atom
     feed for monitoring new issuances.
+
+- name: deck.gl
+  url: https://deck.gl
+  source: https://github.com/visgl/deck.gl
+  thumbnail: assets/thumbnails/deckgl.png
+  category: Developer Tools
+  description: >
+    An open-source, GPU-powered framework for visualizing large datasets with
+    WebGL2 and WebGPU. Builds maps, 3D scenes, and other visuals by stacking
+    composable layers such as arcs, hexagons, heatmaps, and point clouds, with
+    picking, highlighting, and filtering built in. Works standalone or with base
+    maps like MapLibre, Mapbox, and Google Maps, and offers JavaScript, React,
+    and Python (pydeck) APIs.
