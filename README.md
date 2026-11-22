@@ -2,7 +2,7 @@
 
 > A curated personal library of cool websites and tools worth bookmarking.
 
-📚 **30 tools** · 🗓️ **Last updated:** November 2026
+📚 **31 tools** · 🗓️ **Last updated:** November 2026
 
 ---
 
@@ -24,7 +24,7 @@ Toolib is a non-commercial project. It isn't monetized in any way, and it never 
   - [Excalidraw](#excalidraw)
   - [FigCraft](#figcraft)
   - [TerraInk](#terraink)
-- [Developer Tools](#developer-tools) (12)
+- [Developer Tools](#developer-tools) (13)
   - [Bruno](#bruno)
   - [Bundlephobia](#bundlephobia)
   - [Can I email](#can-i-email)
@@ -33,6 +33,7 @@ Toolib is a non-commercial project. It isn't monetized in any way, and it never 
   - [crt.sh](#crtsh)
   - [cssdb](#cssdb)
   - [deck.gl](#deckgl)
+  - [Gridviz](#gridviz)
   - [Localtunnel](#localtunnel)
   - [Lorem Picsum](#lorem-picsum)
   - [Regex101](#regex101)
@@ -233,6 +234,21 @@ A database of CSS features tracked by how far they are in the process of becomin
 | **Source** | [github.com/visgl/deck.gl](https://github.com/visgl/deck.gl) |
 
 An open-source, GPU-powered framework for visualizing large datasets with WebGL2 and WebGPU. Builds maps, 3D scenes, and other visuals by stacking composable layers such as arcs, hexagons, heatmaps, and point clouds, with picking, highlighting, and filtering built in. Works standalone or with base maps like MapLibre, Mapbox, and Google Maps, and offers JavaScript, React, and Python (pydeck) APIs.
+
+---
+
+#### Gridviz
+
+<p align="center">
+    <img src="assets/thumbnails/gridviz.png" alt="Gridviz" width="533">
+</p>
+
+| | |
+|---|---|
+| **Website** | [eurostat.github.io/gridviz/](https://eurostat.github.io/gridviz/) |
+| **Source** | [github.com/eurostat/gridviz](https://github.com/eurostat/gridviz) |
+
+An open-source JavaScript library from Eurostat for mapping gridded data, or any table with x/y coordinates, rendered client-side in the browser. Offers a wide range of cartographic styles, including joyplots, dot density, mosaics, and Lego bricks, along with kernel smoothing, interpolation, and tooltips. Handles large datasets with WebGL styles, multi-resolution zooming, and tiled grids made with GridTiler.
 
 ---
 
