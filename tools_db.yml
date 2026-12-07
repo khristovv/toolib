@@ -373,3 +373,16 @@
     mosaics, and Lego bricks, along with kernel smoothing, interpolation, and
     tooltips. Handles large datasets with WebGL styles, multi-resolution
     zooming, and tiled grids made with GridTiler.
+
+- name: fanart.tv
+  url: https://fanart.tv
+  source: null
+  thumbnail: assets/thumbnails/fanarttv.png
+  category: Reference & Research
+  description: >
+    A community-driven database of high-quality artwork for movies, TV shows,
+    and music, made for decorating media center libraries. Covers clear logos,
+    clear art, character art, backgrounds up to 4K, posters, banners, and disc
+    and CD art, with every upload moderated before it goes live. Entries are
+    matched to TheMovieDB, TheTVDB, and MusicBrainz, and an API feeds the
+    artwork straight into apps like Kodi.

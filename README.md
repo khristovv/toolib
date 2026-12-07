@@ -2,7 +2,7 @@
 
 > A curated personal library of cool websites and tools worth bookmarking.
 
-📚 **31 tools** · 🗓️ **Last updated:** November 2026
+📚 **32 tools** · 🗓️ **Last updated:** December 2026
 
 ---
 
@@ -50,10 +50,11 @@ Toolib is a non-commercial project. It isn't monetized in any way, and it never 
 - [Reading & News](#reading--news) (2)
   - [calibre](#calibre)
   - [NetNewsWire](#netnewswire)
-- [Reference & Research](#reference--research) (8)
+- [Reference & Research](#reference--research) (9)
   - [Auto Catalog Archive](#auto-catalog-archive)
   - [BetaList](#betalist)
   - [Dimensions](#dimensions)
+  - [fanart.tv](#fanarttv)
   - [Killed by Google](#killed-by-google)
   - [Movie Scene Map](#movie-scene-map)
   - [SaaS is Dead](#saas-is-dead)
@@ -483,6 +484,21 @@ A community directory of early-stage startups, where founders list products befo
 | **Source** | *(closed source)* |
 
 Dimensions.com is an ongoing reference database of dimensioned drawings documenting the standard measurements and sizes of the everyday objects and spaces that make up our world. Created as a universal resource to better communicate the basic properties, systems, and logics of our built environment, Dimensions.com is a global platform for increasing public and professional knowledge of life and design.
+
+---
+
+#### fanart.tv
+
+<p align="center">
+    <img src="assets/thumbnails/fanarttv.png" alt="fanart.tv" width="256">
+</p>
+
+| | |
+|---|---|
+| **Website** | [fanart.tv](https://fanart.tv) |
+| **Source** | *(closed source)* |
+
+A community-driven database of high-quality artwork for movies, TV shows, and music, made for decorating media center libraries. Covers clear logos, clear art, character art, backgrounds up to 4K, posters, banners, and disc and CD art, with every upload moderated before it goes live. Entries are matched to TheMovieDB, TheTVDB, and MusicBrainz, and an API feeds the artwork straight into apps like Kodi.
 
 ---
 
